@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hybrid ML Web Application Firewall · Sharif Danish</title>
+  <meta name="description" content="Final-year project: a hybrid web application firewall combining ModSecurity and the OWASP Core Rule Set with a machine-learning classifier.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="home" href="index.html"><span class="tilde">~</span>/sharif-danish</a>
+    <nav aria-label="Main">
+      <a href="index.html">home</a>
+      <a href="index.html#research">research</a>
+      <a href="index.html#projects">projects</a>
+      <a href="waf.html" aria-current="page">waf</a>
+      <a href="photos.html">photos</a>
+      <a href="index.html#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <p class="muted"><span class="ps1"><span class="tilde">~/projects</span>$</span>cat waf/README</p>
+    <h1>Hybrid Machine-Learning Web Application Firewall</h1>
+    <p class="sub">Undergraduate final-year project · 2024 · team lead (team of three) · supervised by Dr Zahid Ullah</p>
+    <p class="submenu">
+      [ <a href="#problem">problem</a>
+      | <a href="#architecture">architecture</a>
+      | <a href="#method">data &amp; method</a>
+      | <a href="#results">results</a>
+      | <a href="#features">features</a> ]
+    </p>
+  </div>
+
+  <section id="problem">
+    <h2 class="prompt"><span class="ps1">$</span>cat problem.txt</h2>
+    <p>
+      Rule-based web application firewalls such as ModSecurity with the OWASP Core Rule Set
+      are effective against known attack patterns, but they depend on hand-written
+      signatures. Our project asked whether a machine-learning classifier, running
+      alongside the rules, could add a second, data-driven opinion on incoming requests,
+      focusing on <strong>SQL injection</strong> and <strong>cross-site scripting</strong>.
+    </p>
+  </section>
+
+  <section id="architecture">
+    <h2 class="prompt"><span class="ps1">$</span>tree architecture/</h2>
+    <p>Simplified overview of how the pieces fit together:</p>
+<pre aria-label="Architecture diagram">
+  client request
+        |
+        v
+  +--------------------------------------+
+  | NGINX                                |
+  |  + ModSecurity v3                    |
+  |  + OWASP Core Rule Set   (rules)     |
+  +------------------+-------------------+
+                     |  request payload
+                     v
+  +--------------------------------------+
+  | Django prediction service   (ML)     |
+  |  trained classifier:                 |
+  |  benign | SQLi | XSS                 |
+  +------------------+-------------------+
+                     |
+          +----------+-----------+
+          v                      v
+   allow / block           audit log
+   decision                   |
+                              +--> dashboard
+                              +--> email alerts
+</pre>
+  </section>
+
+  <section id="method">
+    <h2 class="prompt"><span class="ps1">$</span>cat method.txt</h2>
+    <ul>
+      <li><strong>Data:</strong> roughly <strong>31,000 labelled examples</strong> covering benign traffic, SQL injection and cross-site scripting.</li>
+      <li><strong>Models:</strong> compared multiple classifiers on the same data and selected a tuned <strong>Random Forest</strong>.</li>
+      <li><strong>Integration:</strong> the chosen model was served from a Django prediction service and connected to an NGINX + ModSecurity v3 + OWASP CRS front end.</li>
+      <li><strong>My role:</strong> I led the three-person team through the project.</li>
+    </ul>
+  </section>
+
+  <section id="results">
+    <h2 class="prompt"><span class="ps1">$</span>cat results.txt</h2>
+    <dl class="kv">
+      <dt>best model</dt> <dd>Random Forest</dd>
+      <dt>accuracy</dt>   <dd><strong>≈ 91%</strong> in the project evaluation</dd>
+      <dt>classes</dt>    <dd>benign · SQL injection · cross-site scripting</dd>
+    </dl>
+    <p class="muted" style="margin-top:1rem">
+      This is a project-evaluation figure on our dataset, not a benchmark against
+      production traffic. Measuring false positives and runtime cost more carefully is
+      one of the questions I'd like to take further. See
+      <a href="index.html#research">research interests</a>.
+    </p>
+  </section>
+
+  <section id="features">
+    <h2 class="prompt"><span class="ps1">$</span>ls features/</h2>
+    <ul>
+      <li>Rule-based filtering with ModSecurity v3 and the OWASP Core Rule Set.</li>
+      <li>ML classification of request payloads through a Django service.</li>
+      <li>Dashboard for reviewing detected attacks.</li>
+      <li>Audit logging of requests and decisions.</li>
+      <li>Email alerts for detected attacks.</li>
+    </ul>
+    <p class="tags">NGINX · ModSecurity v3 · OWASP CRS · Django · Python · Random Forest</p>
+  </section>
+
+  <footer>
+    <p class="prompt"><span class="ps1"><span class="tilde">~</span>$</span><a href="index.html#projects">cd ../projects</a></p>
+    <p class="small">© 2026 Sharif Danish</p>
+  </footer>
+
+</main>
+</body>
+</html>
