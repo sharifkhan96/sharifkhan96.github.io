@@ -20,7 +20,7 @@ Personal site. Plain HTML + CSS, with no build step.
 
 ## Edit
 
-Everything is in `index.html` (content) and `style.css` (look). Preview locally with:
+Pages: `index.html` (home), `waf.html` (final-year project), `photos.html` (photos). Look: `style.css`. Images live in `img/` (resized, metadata stripped). Preview locally with:
 
 ```sh
 python3 -m http.server 8000   # then open http://localhost:8000
