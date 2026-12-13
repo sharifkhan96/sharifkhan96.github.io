@@ -4,277 +4,361 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sharif Danish</title>
-  <meta name="description" content="Sharif Danish: MSc Computer Science student at King's College London. Web application security, secure software engineering and machine learning for attack detection.">
+  <meta name="description" content="Sharif Danish, MSc Computer Science student at King's College London. Research interests in machine learning for security, secure software engineering and active experiment design for understanding AI agents.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="topbar">
   <div class="inner">
-    <a class="home" href="index.html"><span class="tilde">~</span>/sharif-danish</a>
+    <a class="home" href="index.html">Sharif Danish</a>
     <nav aria-label="Main">
-      <a href="index.html" aria-current="page">home</a>
-      <a href="index.html#research">research</a>
-      <a href="index.html#projects">projects</a>
-      <a href="waf.html">waf</a>
-      <a href="photos.html">photos</a>
-      <a href="index.html#contact">contact</a>
+      <a href="#about" aria-current="page">About</a>
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="photos.html">Photos</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-  <div class="hero">
+  <div class="hero" id="about">
     <img src="img/portrait.jpg" alt="Portrait of Sharif Danish" width="600" height="600">
     <div>
       <h1>Sharif Danish</h1>
-      <p class="sub">MSc Computer Science · King's College London</p>
-      <p class="links">
-        <a href="https://github.com/sharifkhan96">github</a>
-        <a href="https://www.linkedin.com/in/sharif-danish-b5003220a/">linkedin</a>
-        <a href="mailto:sharif.danish@kcl.ac.uk">email</a>
-      </p>
+      <p class="role">MSc Computer Science, King's College London</p>
+      <p class="focus">Machine learning · Software security · AI agents</p>
+      <ul class="links">
+        <li><a href="mailto:sharif.danish@kcl.ac.uk">Email</a></li>
+        <li><a href="https://github.com/sharifkhan96">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sharif-danish-b5003220a/">LinkedIn</a></li>
+      </ul>
     </div>
   </div>
 
-  <section id="about">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>cat about.txt</h2>
+  <section id="bio" aria-label="About">
     <p>
-      I'm Sharif Danish, a Computer Science MSc student at King's College London.
-      I'm interested in software security, web application security, and how machine
-      learning can improve attack detection.
+      I am an MSc Computer Science student at King's College London with 3+ years of
+      experience designing, building and securing production web applications, most recently
+      as Chief Technology Officer of RelayTrust. My research interests span machine learning,
+      Bayesian experimental design and software security, with independent work on active
+      experiment design for identifying chess-playing agents and on ML-based web-attack
+      detection.
     </p>
     <p>
-      For my undergraduate final-year project, I led a team that built a
-      <a href="waf.html">hybrid web application firewall</a> combining rules with an
-      ML classifier. I also have experience building and deploying full-stack web
-      applications with Python, Django, React and Linux.
+      I work mainly in Python, Django, React, PostgreSQL and Linux, and I aim to combine
+      rigorous engineering with research. My undergraduate final-year project, which I led,
+      was a <a href="waf.html">hybrid machine-learning web application firewall</a>.
     </p>
   </section>
 
   <section id="research">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>cat research_interests.txt</h2>
-    <p>
-      My main interests are <strong>web application security</strong>,
-      <strong>secure software engineering</strong>, and
-      <strong>applied machine learning for defensive security</strong>.
-      I'm interested in how ML classifiers can complement rule-based web defences, and in
-      how to evaluate them honestly: detection performance, false positives and runtime cost.
-    </p>
-    <p>I'm open to research opportunities in three directions:</p>
+    <h2>Research interests</h2>
     <dl class="kv">
-      <dt>security + ai</dt>
+      <dt>Security and AI</dt>
       <dd>ML-based intrusion and attack detection, adversarial robustness of security
           classifiers, and the security of AI systems and LLM-powered applications.</dd>
-      <dt>quantum</dt>
-      <dd>Post-quantum cryptography and migrating real systems to it, and quantum
-          computing as it relates to security and machine learning.</dd>
-      <dt>space</dt>
-      <dd>Security and reliability of space and satellite systems: ground segments,
-          communication links and onboard software.</dd>
+      <dt>Understanding agents</dt>
+      <dd>Bayesian inference and active experiment design for identifying how black-box
+          agents, including people, make decisions.</dd>
+      <dt>Evaluation</dt>
+      <dd>Measuring ML-based defences honestly: detection performance, false positives
+          and runtime cost, not accuracy alone.</dd>
+      <dt>Emerging areas</dt>
+      <dd>Post-quantum cryptography in real systems, and the security and reliability of
+          space and satellite systems.</dd>
     </dl>
     <p>
-      I'm currently exploring security-focused topics for my MSc dissertation and would be
-      glad to hear about research assistant roles, PhD positions or collaborations in these
+      I am developing my MSc dissertation topic and welcome conversations about
+      <strong>PhD positions</strong>, research assistant roles and collaborations in these
       areas. <a href="#contact">Get in touch.</a>
     </p>
   </section>
 
-  <section id="education">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>cat education.txt</h2>
+  <section id="publications">
+    <h2>Preprints</h2>
+    <div class="pub">
+      <p>
+        <span class="title">Active Experiment Design on the Chessboard: Identifying Black-Box
+        Agents, Exposing Misspecification, and Probing Human Play.</span><br>
+        Sharif Danish. <span class="venue">Preprint</span>, 2026.
+      </p>
+      <p class="actions">
+        <a href="https://github.com/sharifkhan96/chessApp/blob/main/paper/activechess-paper.pdf">PDF</a>
+        <a href="https://github.com/sharifkhan96/chessApp">Code</a>
+      </p>
+    </div>
+  </section>
 
-    <article>
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="entry">
       <div class="row">
-        <h3>MSc Computer Science, King's College London</h3>
+        <h3>MSc Computer Science</h3>
         <span class="date">Sep 2026 – Sep 2027 (expected)</span>
       </div>
-      <p class="muted">London, UK</p>
-      <p>
-        Selected modules: Security Engineering, Computer Vision, Software Measurement
-        &amp; Testing, Agents &amp; Multi-Agent Systems.
-      </p>
+      <p class="where">King's College London, London, UK</p>
+      <p>Modules: Agents &amp; Multi-Agent Systems, Security Engineering, Computer Vision,
+         Software Measurement &amp; Testing.</p>
       <ul>
-        <li>
-          <strong>Computer Vision.</strong> Compared handcrafted features with pretrained
-          ResNet features for plankton image classification. In coursework evaluation, the
-          best handcrafted-feature model (Extra Trees) reached about 0.66 macro F1. A
-          classifier on combined ResNet-18 and ResNet-50 features reached about
-          <strong>0.88 mean macro F1</strong>.
-        </li>
-        <li>
-          <strong>Software Measurement &amp; Testing.</strong> Used pytest and coverage
-          tooling to test an online shopping system, including discount thresholds, coupon
-          validation and item aggregation.
-        </li>
-        <li>
-          <strong>Student representation.</strong> Student representative on the
-          Staff–Student Liaison Committee, 2026–27.
-        </li>
+        <li><strong>Computer Vision:</strong> compared handcrafted image features with
+            pretrained ResNet features for plankton image classification. The best
+            handcrafted-feature model (Extra Trees) reached about 0.66 macro F1; a
+            classifier on combined ResNet-18 and ResNet-50 features reached about
+            <strong>0.88 mean macro F1</strong>.</li>
+        <li><strong>Software Measurement &amp; Testing:</strong> tested an online shopping
+            system with pytest and coverage tooling, covering discount thresholds, coupon
+            validation and item aggregation.</li>
       </ul>
-    </article>
+    </div>
 
-    <article>
+    <div class="entry">
       <div class="row">
-        <h3>Undergraduate studies, Computer Science</h3>
-        <span class="date">2020 – 2024</span>
+        <h3>BSc Computer Science</h3>
+        <span class="date">Sep 2020 – Aug 2024</span>
       </div>
-      <p>
-        Core coursework in <strong>data structures &amp; algorithms</strong>,
-        <strong>operating systems</strong>, <strong>databases</strong>, computer networks,
-        cybersecurity, parallel &amp; distributed computing, and
-        <strong>machine learning</strong> (supervised and unsupervised).
-      </p>
+      <p class="where">Institute of Management Sciences (IMSciences), Peshawar · GPA 3.49 / 4.00</p>
+      <p>Relevant study: data structures and algorithms, mathematics, machine learning,
+         operating systems, databases, computer networks and cybersecurity.</p>
       <ul>
-        <li>Final-year project: <a href="waf.html">Hybrid Machine-Learning Web Application Firewall</a>, as team lead.</li>
-        <li>Hands-on Linux work throughout: Ubuntu administration, shell scripting and server deployment.</li>
+        <li>Final-year project (team lead): <a href="waf.html">Hybrid Machine-Learning Web
+            Application Firewall</a>.</li>
       </ul>
-    </article>
+    </div>
 
-    <article>
+    <div class="entry">
       <div class="row">
         <h3>Diploma in Information Technology</h3>
         <span class="date">Jun 2018 – Jun 2019</span>
       </div>
-      <p>Best Project of the Year award, for a blood donation website.</p>
-    </article>
+      <p>Best Project of the Year award, for a blood-donation website.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Chief Technology Officer / Software Engineer</h3>
+        <span class="date">Jul 2025 – Aug 2026</span>
+      </div>
+      <p class="where"><a href="https://relaytrust.uk/">RelayTrust</a>, London</p>
+      <ul>
+        <li>Designed the product architecture and built full-stack features with Python,
+            Django, JavaScript, React, PostgreSQL and REST APIs.</li>
+        <li>Integrated third-party telecom, payment and digital-product APIs for secure
+            international transactions.</li>
+        <li>Implemented authentication, authorisation, input validation, API security,
+            automated testing and quality-assurance processes.</li>
+        <li>Managed deployment, monitoring and performance optimisation on Linux and NGINX
+            with Git-based release workflows.</li>
+        <li>Maintained <strong>99.8% platform uptime</strong> and onboarded
+            <strong>150+ users</strong> within the first three months of launch.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Career break</h3>
+        <span class="date">Dec 2024 – Jul 2025</span>
+      </div>
+      <ul>
+        <li>Competed in online and over-the-board club chess, reaching the
+            <strong>top 1% globally on Chess.com</strong>.</li>
+        <li>Participated in hackathons and travelled internationally, including Switzerland
+            and the UK.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Software Engineering Intern</h3>
+        <span class="date">Nov 2022 – Nov 2024</span>
+      </div>
+      <p class="where">Corvit Systems, Peshawar</p>
+      <ul>
+        <li>Developed and maintained secure web applications (including corvitpeshawar.com)
+            using Python, Django, JavaScript and relational databases.</li>
+        <li>Improved application uptime from <strong>93% to 98%</strong> through Bash
+            automation for Linux monitoring, administration and security checks.</li>
+        <li>Implemented REST APIs, authentication, authorisation, validation and secure coding
+            practices across application features.</li>
+      </ul>
+    </div>
   </section>
 
   <section id="projects">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>ls -l projects/</h2>
+    <h2>Projects</h2>
+
+    <div class="card">
+      <div class="row">
+        <h3><a href="https://github.com/sharifkhan96/chessApp">ActiveChess: Active Experiment Design for Chess Agents</a></h3>
+        <span class="date">2026</span>
+      </div>
+      <ul>
+        <li>Built a Python research framework that treats a chess agent as a black box and
+            designs the most informative positions to identify how it decides, adapting the
+            ATLAS approach.</li>
+        <li>Used exact Bayesian inference and expected-information-gain design to identify
+            agents in a median of <strong>2–5 positions, against 7–14 at random</strong>;
+            wrote up the results as a <a href="#publications">17-page preprint</a>.</li>
+      </ul>
+      <ul class="tags"><li>Python</li><li>python-chess</li><li>Bayesian inference</li><li>Experimental design</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <h3><a href="https://github.com/sharifkhan96/TradeAllN">TradeAllN: Stock Paper-Trading Platform</a></h3>
+        <span class="date">2026</span>
+      </div>
+      <p>Full-stack trading simulator with live WebSocket prices, order matching and
+         plain-English automations.</p>
+      <ul class="tags"><li>Django</li><li>Channels</li><li>Celery</li><li>PostgreSQL</li><li>Redis</li><li>React + TypeScript</li><li>Docker</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <h3><a href="https://github.com/sharifkhan96/myComputerSpecs">MyComputerSpecs: System Monitoring Dashboard</a></h3>
+        <span class="date">2026</span>
+      </div>
+      <p>Real-time monitor for CPU, memory, disk, network and GPU, with live charts and
+         history stored in PostgreSQL.</p>
+      <ul class="tags"><li>Django</li><li>React</li><li>PostgreSQL</li><li>Docker</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <h3><a href="https://github.com/sharifkhan96/PhishLense">PhishLense: AI Security Copilot</a></h3>
+        <span class="date">2026</span>
+      </div>
+      <p>AI copilot, built at an Imperial AI hackathon, that classifies emails, links, text and
+         voice messages with an ML model and explains threats to the user.</p>
+      <ul class="tags"><li>Django</li><li>React + TypeScript</li><li>Machine learning</li></ul>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <h3><a href="https://github.com/sharifkhan96/mouse_scrolling">Face Slide Control: Hands-Free Computer Control</a></h3>
+        <span class="date">2025</span>
+      </div>
+      <p>On-device Python app for Ubuntu that maps webcam face and hand gestures and offline
+         voice commands to scrolling, clicks and slide navigation.</p>
+      <ul class="tags"><li>Python</li><li>Computer vision</li><li>Offline speech</li></ul>
+    </div>
 
     <div class="card">
       <div class="row">
         <h3><a href="waf.html">Hybrid Machine-Learning Web Application Firewall</a></h3>
         <span class="date">2024</span>
       </div>
-      <p>
-        Led a three-person final-year project that integrated NGINX, ModSecurity v3 and the
-        OWASP Core Rule Set with a Django prediction service. Compared several classifiers on
-        roughly 31,000 labelled examples (benign traffic, SQL injection, cross-site scripting).
-        In the project evaluation, the Random Forest reached approximately
-        <strong>91% accuracy</strong>. The prototype also had a dashboard, audit logging and
-        email alerts.
-      </p>
-      <p class="tags">NGINX · ModSecurity v3 · OWASP CRS · Django · Random Forest</p>
-      <p class="more"><a href="waf.html">read more →</a></p>
+      <p>Final-year project (team lead). Paired NGINX, ModSecurity v3 and the OWASP Core Rule
+         Set with a Django ML microservice; a tuned Random Forest trained on ~31,000 payloads
+         detected SQL injection and XSS at <strong>~91% accuracy</strong>.</p>
+      <ul class="tags"><li>NGINX</li><li>ModSecurity v3</li><li>OWASP CRS</li><li>Django</li><li>Random Forest</li></ul>
+      <p class="more"><a href="waf.html">Project write-up →</a></p>
     </div>
 
     <div class="card">
       <div class="row">
-        <h3>Plankton Image Classification</h3>
-        <span class="date">2026</span>
+        <h3><a href="https://github.com/sharifkhan96/6th-Semester_IoT-Project">Flood &amp; Water Monitoring: IoT Project</a></h3>
+        <span class="date">2023</span>
       </div>
-      <p>
-        Built and compared two coursework pipelines: handcrafted image features with
-        tree-based models, and pretrained ResNet feature extractors with a separate
-        classifier. Evaluated with macro F1 and measured CPU inference time for the
-        submission.
-      </p>
-      <p class="tags">Python · ResNet-18/50 · Extra Trees · macro F1</p>
+      <p>Co-built, in a team of three, an Arduino water-level monitor with real-time
+         flood-warning alerts.</p>
+      <ul class="tags"><li>Arduino</li><li>C++</li><li>IoT</li></ul>
     </div>
 
-    <div class="card">
-      <div class="row">
-        <h3>PhishLense</h3>
-        <span class="date">2026</span>
-      </div>
-      <p>
-        AI-assisted phishing analysis tool built at an Imperial AI hackathon. Explored how to
-        flag suspicious content across formats and explain the risks to users.
-      </p>
-      <p class="tags">Django · React</p>
-    </div>
-
-    <div class="card">
-      <div class="row">
-        <h3>Face Slide Control</h3>
-        <span class="date">2025</span>
-      </div>
-      <p>
-        Python application for Ubuntu that maps webcam gestures and offline voice commands to
-        scrolling, clicks and slide navigation. All processing runs on the device.
-      </p>
-      <p class="tags">Python · computer vision · offline speech</p>
-    </div>
-
-    <h3 class="muted" style="margin-top:1.6rem">other software</h3>
+    <h3 class="subhead">Also</h3>
     <ul>
-      <li><strong>TradeAllN.</strong> Paper-trading simulator with live WebSocket pricing, order matching and natural-language automations. <span class="tags">Django · React · PostgreSQL · Redis · Docker</span></li>
-      <li><strong>MyComputerSpecs.</strong> Live system-monitoring dashboard for CPU, memory, disk, network, GPU and processes, with history in PostgreSQL.</li>
-      <li><strong><a href="https://chessbeyond.com/">ChessBeyond</a>.</strong> Django and React community project for Afghan chess players.</li>
-      <li><strong>abnormalfndr.</strong> Tool for detecting broken links and outdated web assets, packaged with Docker Compose.</li>
-      <li><strong>Parallel &amp; distributed computing.</strong> POSIX threads, MPI communication patterns and parallel matrix multiplication in C.</li>
-      <li><strong>Flood monitoring (IoT).</strong> Co-built an Arduino water-level monitor that issued real-time alerts for early flood warning.</li>
+      <li><a href="https://chessbeyond.com/"><strong>ChessBeyond</strong></a>: Django and React
+          community platform for Afghan chess players.</li>
+      <li><a href="https://github.com/sharifkhan96/Parallel_distributed_systems_semester_project"><strong>Parallel and distributed computing</strong></a>:
+          POSIX threads, MPI communication patterns and parallel matrix multiplication in C.</li>
     </ul>
     <p class="muted">More on <a href="https://github.com/sharifkhan96">github.com/sharifkhan96</a>.</p>
   </section>
 
-  <section id="experience">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>history --work</h2>
-
-    <article>
-      <div class="row">
-        <h3>CTO / Software Engineer, <a href="https://relaytrust.uk/">RelayTrust</a></h3>
-        <span class="date">Jul 2025 – Aug 2026</span>
-      </div>
-      <p>
-        Designed and built a digital products platform for mobile top-ups, data bundles,
-        gift cards and eSIMs. Worked on product architecture, third-party API integrations,
-        authentication, application security and Linux/NGINX deployments.
-      </p>
-    </article>
-
-    <article>
-      <div class="row">
-        <h3>Software Engineering Intern, Corvit Systems, Peshawar</h3>
-        <span class="date">Nov 2022 – Nov 2024</span>
-      </div>
-      <p>
-        Developed and maintained Django web applications and REST APIs. Worked on
-        authentication, input validation, and Bash automation for Linux monitoring and
-        administration.
-      </p>
-    </article>
-  </section>
-
-  <section id="teaching">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>cat teaching_and_leadership.txt</h2>
+  <section id="service">
+    <h2>Leadership and memberships</h2>
     <ul>
-      <li><strong>AI/ML Team Lead</strong>, Google Developer Student Club at IMSciences (2023–2024). Led learning sessions, model-training activities and technical presentations.</li>
-      <li>Delivered a lecture on Java methods and a separate cybersecurity session, each for around 50 students.</li>
-      <li><strong>Publicity Officer</strong>, Afghan Welfare Society, King's College London.</li>
-      <li><strong>Associate Member</strong>, BCS, The Chartered Institute for IT (since 2025).</li>
-      <li>Certifications: Machine Learning (Stanford Online &amp; DeepLearning.AI, 2023), CCNA, MCSE, Ethical Hacking Essentials (EC-Council), Cybersecurity for Everyone.</li>
-      <li>Competitive chess player, ranked in the <strong>top 1% globally</strong>, and English Chess Federation member. See <a href="photos.html#chess">photos</a>.</li>
+      <li><strong>PGT Advanced Computing Representative</strong>, Student–Staff Liaison
+          Committee, King's College London (2026–27).</li>
+      <li><strong>Publicity Officer</strong>, Afghan Welfare Society (AWS), King's College
+          London (2026–27).</li>
+      <li><strong>Competitive chess player</strong>, King's Chess Club B team (2026–27); top 1%
+          globally on Chess.com. <a href="photos.html#chess">Photos</a></li>
+      <li><strong>AI/ML Team Lead</strong>, Google Developer Student Club, IMSciences
+          (2023–24): led learning sessions, model-training activities and technical talks.</li>
+      <li>Guest lectures on Java methods and on cybersecurity, each for around 50 students.</li>
+      <li><strong>Member:</strong> BCS, The Chartered Institute for IT (Associate); English
+          Chess Federation; King's Robotics Society; King's Tech Society.</li>
     </ul>
   </section>
 
   <section id="skills">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>skills --list</h2>
+    <h2>Technical skills</h2>
     <dl class="kv">
-      <dt>languages</dt>     <dd>Python, C, C++, Java, JavaScript, Bash, Assembly</dd>
-      <dt>web &amp; data</dt> <dd>Django, Django REST Framework, React, REST APIs, PostgreSQL, MySQL, Redis</dd>
-      <dt>ml</dt>            <dd>supervised &amp; unsupervised learning, scikit-learn, PyTorch, OpenCV, pretrained ResNet feature extraction</dd>
-      <dt>systems</dt>       <dd>Linux (Ubuntu), Bash scripting, operating systems, data structures &amp; algorithms, SQL databases</dd>
-      <dt>security / infra</dt><dd>NGINX, ModSecurity, OWASP CRS, Docker, Git, GitHub</dd>
-      <dt>testing</dt>       <dd>pytest, coverage measurement, boundary-value testing</dd>
+      <dt>Languages</dt>
+      <dd>Python, JavaScript, C, C++, Java, Bash/Shell, Assembly</dd>
+      <dt>Backend and web</dt>
+      <dd>Django, Django REST Framework, REST APIs, React, HTML5, CSS3, system design</dd>
+      <dt>Data and ML</dt>
+      <dd>Supervised and unsupervised learning, Bayesian inference, active experimental
+          design, reinforcement learning from human feedback (RLHF), scikit-learn, PyTorch,
+          OpenCV</dd>
+      <dt>Databases</dt>
+      <dd>PostgreSQL, MySQL, SQLite, Oracle</dd>
+      <dt>Security and infra</dt>
+      <dd>Ubuntu Linux, Windows Server 2022, Active Directory, NGINX, Apache, ModSecurity,
+          OWASP CRS, Snort, Cisco ASA, Fortinet, Docker</dd>
+      <dt>Tools</dt>
+      <dd>Git, GitHub, Burp Suite, Metasploit, Selenium, UPPAAL, pytest, LaTeX, VS Code,
+          Neovim, VirtualBox</dd>
     </dl>
   </section>
 
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="certs">
+      <li><span>Supervised Machine Learning – DeepLearning.AI &amp; Stanford Online (Coursera)</span><span class="date">2023</span></li>
+      <li><span>IBM Cybersecurity Analyst – IBM (Coursera)</span><span class="date">2023</span></li>
+      <li><span>Ethical Hacking Essentials – EC-Council</span><span class="date">2023</span></li>
+      <li><span>Cybersecurity for Everyone – University of Maryland</span><span class="date">2023</span></li>
+      <li><span>Linux Foundation Certified Engineer (LFCE) – LearnQuest (Coursera)</span><span class="date">2023</span></li>
+      <li><span>Internet of Things (IoT) – UC Irvine (Coursera)</span><span class="date">2023</span></li>
+      <li><span>Research – University of London (Coursera)</span><span class="date">2023</span></li>
+      <li><span>Cisco Certified Network Associate (CCNA)</span><span class="date">2022</span></li>
+      <li><span>Microsoft Certified Solutions Expert (MCSE)</span><span class="date">2022</span></li>
+    </ul>
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>Competitive chess, tennis, research papers and technical literature, software security,
+       AI and robotics.</p>
+  </section>
+
   <section id="contact">
-    <h2 class="prompt"><span class="ps1"><span class="tilde">~</span>$</span>finger sharif</h2>
+    <h2>Contact</h2>
     <dl class="kv">
-      <dt>email</dt>    <dd><a href="mailto:sharif.danish@kcl.ac.uk">sharif.danish@kcl.ac.uk</a></dd>
-      <dt>github</dt>   <dd><a href="https://github.com/sharifkhan96">github.com/sharifkhan96</a></dd>
-      <dt>linkedin</dt> <dd><a href="https://www.linkedin.com/in/sharif-danish-b5003220a/">linkedin.com/in/sharif-danish-b5003220a</a></dd>
-      <dt>location</dt> <dd>London, UK</dd>
+      <dt>Email</dt>    <dd><a href="mailto:sharif.danish@kcl.ac.uk">sharif.danish@kcl.ac.uk</a></dd>
+      <dt>GitHub</dt>   <dd><a href="https://github.com/sharifkhan96">github.com/sharifkhan96</a></dd>
+      <dt>LinkedIn</dt> <dd><a href="https://www.linkedin.com/in/sharif-danish-b5003220a/">linkedin.com/in/sharif-danish-b5003220a</a></dd>
+      <dt>Location</dt> <dd>London, UK</dd>
     </dl>
   </section>
 
   <footer>
-    <p class="prompt"><span class="ps1"><span class="tilde">~</span>$</span><span class="cursor" aria-hidden="true">_</span></p>
-    <p class="small">© 2026 Sharif Danish · last updated Dec 2026</p>
+    <p>© 2026 Sharif Danish</p>
+    <p>Last updated December 2026</p>
   </footer>
 
 </main>
