@@ -298,17 +298,15 @@ ul.certs li:last-child { border-bottom: 0; }
   }
   .topbar nav {
     flex-wrap: nowrap;
-    overflow-x: auto;
+    justify-content: space-between;
     gap: 0;
-    margin: 0 -1rem;
-    padding: 0 0.5rem;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
+    margin: 0 -0.4rem;
   }
-  .topbar nav::-webkit-scrollbar { display: none; }
+  .topbar nav .wide-only { display: none; }
   .topbar nav a {
     flex: 0 0 auto;
-    padding: 0.55rem 0.6rem 0.6rem;
+    font-size: 0.9rem;
+    padding: 0.5rem 0.4rem 0.6rem;
     border-bottom: 2px solid transparent;
   }
   .topbar nav a[aria-current="page"] { border-bottom-color: var(--accent); }
@@ -354,6 +352,10 @@ ul.certs li:last-child { border-bottom: 0; }
   figure img { border-radius: 10px; }
   pre { font-size: 0.72rem; padding: 0.8rem; }
   footer { flex-direction: column; }
+}
+
+@media (max-width: 370px) {
+  .topbar nav a { font-size: 0.8rem; padding-left: 0.25rem; padding-right: 0.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
